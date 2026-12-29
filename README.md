@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة vram_viz للغة APL
 
 مكتبة vram_viz للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `vram_viz`.
